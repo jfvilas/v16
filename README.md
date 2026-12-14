@@ -18,7 +18,7 @@ https://raw.githubusercontent.com/jfvilas/kwirth/master/manifest.json
 ```
 
 Then install **V16 Provider** from the provider manager. Kwirth needs a restart to load a new provider.
-Source code: [github.com/jfvilas/kwirth](https://github.com/jfvilas/kwirth) (folder `providers/v16`).
+Source code: [github.com/jfvilas/v16](https://github.com/jfvilas/v16).
 
 ## What it does
 
